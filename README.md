@@ -1,103 +1,94 @@
 <div align="center">
 
-<img src="https://img.icons8.com/fluency/100/water.png" alt="Aqua Insights Logo" width="90" />
+<br/>
 
-# 🌊 Aqua Insights
+<img src="https://img.shields.io/badge/🌊-Aqua%20Insights-00BFA5?style=for-the-badge&labelColor=0D1B2A&color=00BFA5" height="50"/>
 
-### _An AI-Driven Unified Data Platform for Oceanographic, Fisheries, and Molecular Biodiversity Insights_
+# Aqua Insights
 
-[![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+### *An AI-Driven Unified Data Platform for Oceanographic, Fisheries, and Molecular Biodiversity Insights*
+
+[![Next.js](https://img.shields.io/badge/Next.js_15-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Google Genkit](https://img.shields.io/badge/Google_Genkit-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://firebase.google.com/docs/genkit)
+[![Google Gemini](https://img.shields.io/badge/Google_Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://deepmind.google/technologies/gemini/)
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
 
-**Aqua Insights** bridges the gap between complex marine datasets and actionable scientific knowledge — all powered by Google's Gemini AI.
+<br/>
 
-[🚀 Live Demo](https://aqua-insights.vercel.app) · [🐛 Report Bug](https://github.com/GayatriParimiDev/AquaInsights/issues) · [💡 Request Feature](https://github.com/GayatriParimiDev/AquaInsights/issues)
+> **Aqua Insights** bridges the gap between complex marine data and actionable intelligence. Built for researchers, conservationists, and policy-makers who need to make sense of oceanographic, fisheries, and biodiversity data — all in one place.
+
+<br/>
 
 </div>
 
 ---
 
+## 🌊 Overview
+
+The ocean covers over **70% of the Earth's surface** and is home to more than **250,000 known species**, yet our ability to integrate and analyze its diverse datasets remains fragmented and siloed. **Aqua Insights** changes that.
+
+This platform is a next-generation marine science intelligence tool that combines **interactive data visualization**, **AI-powered analysis**, and **cross-domain correlation** to give marine scientists and conservationists an unprecedented view of ocean health, biodiversity trends, and fisheries dynamics — all accessible through a clean, modern web interface.
+
+Whether you're studying the impact of rising sea temperatures on fish populations, identifying an unknown marine species, or correlating biodiversity datasets, Aqua Insights provides the tools to do it efficiently and intelligently.
+
+---
+
 ## 📸 Screenshots
 
-### Landing Page
-> A cinematic, full-viewport hero section with an ocean backdrop that immediately communicates the platform's purpose — connecting researchers to the intelligence of the sea.
+### 🏠 Landing Page
+![Aqua Insights Landing Page](docs/screenshots/landing.png)
 
-![Landing Page — Aqua Insights hero with ocean background](https://raw.githubusercontent.com/GayatriParimiDev/AquaInsights/main/public/screenshots/landing.png)
-
----
-
-### Cross-Domain Correlation Analysis _(AI-Powered)_
-> Select from curated oceanographic and biodiversity datasets, define your research focus, and let Gemini AI surface hidden correlations between ocean parameters, fish distribution, and ecosystem health — in seconds.
-
-![Cross-Domain Correlation Analysis dashboard](https://raw.githubusercontent.com/GayatriParimiDev/AquaInsights/main/public/screenshots/correlation.png)
+A cinematic, full-bleed landing page featuring a dramatic ocean photograph. The title **Aqua Insights** is centered with its tagline — *"An AI-Driven Unified Data Platform for Oceanographic, Fisheries, and Molecular Biodiversity Insights"* — and a prominent **"Enter Dashboard"** call-to-action button. The dark overlay and atmospheric design immediately convey the depth and seriousness of the platform.
 
 ---
 
-### Otolith Visualizer
-> An interactive morphometrics tool that renders a real-time SVG model of a fish otolith. Adjust sliders for length, width, and growth rings to simulate how these characteristics change across species and age classes — paired with a reference image for direct comparison.
+### 🔗 Cross-Domain Correlation Analysis
+![Cross-Domain Correlation Analysis](docs/screenshots/correlation.png)
 
-![Otolith Visualizer with interactive sliders and reference image](https://raw.githubusercontent.com/GayatriParimiDev/AquaInsights/main/public/screenshots/otolith.png)
+The **Correlation Analysis** module is one of the most powerful features of Aqua Insights. Users can:
+- Select from **Oceanographic Datasets** (Temperature Data, Salinity Data, Nutrient Data)
+- Select from **Biodiversity Datasets** (Fish Abundance Data, Species Richness Data, Plankton Biomass Data)
+- Define a custom **Research Focus** query (e.g. *"Impact of rising sea temperatures on coastal fish populations"*)
+- Trigger an **AI-powered analysis** via the **Run AI Analysis** button
+
+The left sidebar provides seamless navigation between all dashboard modules, with blue `AI` badges marking AI-powered sections.
 
 ---
 
-### Interactive Ocean Viewer
-> A stunning, annotated ocean viewer displaying biodiversity hotspots, temperature anomalies, and ecosystem points of interest as interactive markers over high-resolution ocean imagery.
+### 🐟 Otolith Visualizer
+![Otolith Visualizer](docs/screenshots/otolith.png)
 
-![Interactive Ocean Viewer with biodiversity hotspot markers](https://raw.githubusercontent.com/GayatriParimiDev/AquaInsights/main/public/screenshots/ocean-viewer.png)
+Otoliths — tiny calcium carbonate structures inside fish ears — are critical for fish age estimation and ecosystem studies. The **Otolith Visualizer** offers:
+- An **interactive canvas model** that renders otolith shape with concentric growth rings
+- A live **Reference Image** of the corresponding fish species
+- Adjustable sliders for **Length (mm)**, **Width (mm)**, and **Growth Rings** that dynamically update the visualization in real time
+- A side-by-side layout comparing the abstract model with the reference photograph
+
+This tool is invaluable for fisheries researchers doing morphometric analysis without expensive lab equipment.
 
 ---
 
-## 🌟 Overview
+### 🗺️ Interactive Ocean Viewer
+![Interactive Ocean Viewer](docs/screenshots/ocean-viewer.png)
 
-Marine science suffers from severe **data fragmentation** — oceanographic data, fisheries records, eDNA sequences, and taxonomic databases are siloed across dozens of incompatible systems. Researchers waste weeks manually correlating datasets that should speak to each other automatically.
-
-**Aqua Insights solves this** by providing a unified, AI-augmented platform where:
-- Datasets are aggregated and made queryable in one place
-- Google's Gemini 2.5 Flash performs cross-domain analysis on demand
-- Visualizations make complex data intuitively understandable
-- Species identification and article generation reduce manual research overhead
-
-Whether you're a **marine biologist**, **fisheries manager**, **conservation policymaker**, or a **citizen scientist** — Aqua Insights gives you the tools of a research lab in a browser tab.
+An immersive **full-screen ocean imagery viewer** that brings the underwater world to life:
+- High-resolution underwater imagery showing coral reefs, fish schools, and biodiversity hotspots
+- **Interactive data point markers** (glowing teal dots) overlaid on the ocean scene, allowing users to click and explore location-specific data
+- The viewer serves as a visual anchor for oceanographic datasets, giving geographical and ecological context to the numbers
 
 ---
 
 ## ✨ Key Features
 
-### 🌍 Interactive Ocean Viewer
-Explore the ocean through a richly annotated, high-resolution viewer. Green interactive markers pinpoint biodiversity hotspots, temperature anomaly zones, and sampling sites. Click any marker to surface contextual data about that region — species counts, recent temperature readings, or eDNA signals.
-
-### 🔬 AI Cross-Domain Correlation Analysis _(Powered by Gemini)_
-The flagship feature. Select from a curated library of:
-- **Oceanographic datasets** — Temperature Data, Salinity Data, Nutrient Data
-- **Biodiversity datasets** — Fish Abundance Data, Species Richness Data, Plankton Biomass Data
-
-Then type a natural-language **Research Focus** (e.g., _"Impact of rising sea temperatures on coastal fish populations"_) and click **Run AI Analysis**. Gemini 2.5 Flash runs a statistical correlation analysis, identifies significant relationships, and returns structured insights — in plain language.
-
-> This feature replaces what would typically be weeks of manual data preparation and statistical modelling.
-
-### 🐟 Otolith Visualizer
-Otoliths (fish ear stones) are the primary tool marine biologists use to determine fish age and growth history. This interactive visualizer:
-- Renders a **real-time SVG model** of an otolith with accurate growth ring geometry
-- Exposes sliders for **Length (mm)**, **Width (mm)**, and **Growth Ring count**
-- Displays a **reference image** of the species alongside the model for direct morphometric comparison
-- Updates the model in real-time as sliders are adjusted
-
-This tool accelerates the otolith reading process and is useful for training junior researchers.
-
-### 🧬 AI Taxonomic Assistant _(Powered by Gemini)_
-Describe the physical characteristics of an unknown marine organism in natural language — coloration, fin morphology, body shape, habitat depth — and the Taxonomic Assistant returns:
-- Full **taxonomic classification** (Kingdom → Species)
-- Suggested **common names**
-- **Likely geographic range** and habitat
-- Links to further research
-
-No specimen required. Just describe what you see.
-
-### 📰 AI Ocean Articles Generator _(Powered by Gemini)_
-Stay current with ocean science without trawling through academic journals. Enter any marine science topic and receive a full, well-structured article written by Gemini — covering recent discoveries, ecological significance, and research frontiers. Topics can be as broad as _"deep-ocean creatures"_ or as specific as _"bioluminescence in the mesopelagic zone."_
+| Feature | Description |
+|---|---|
+| 🗺️ **Interactive Ocean Viewer** | Visualize oceanographic data points on high-res underwater imagery with interactive hotspot markers |
+| 🔗 **AI Correlation Analysis** | Cross-domain analysis of ocean parameters vs. biodiversity datasets, powered by Gemini AI |
+| 🐟 **Otolith Visualizer** | Real-time interactive morphometrics tool for fish otolith shape and growth ring analysis |
+| 🔬 **AI Taxonomic Assistant** | Identify marine species by describing their characteristics — AI returns taxonomy & habitats |
+| 📰 **AI Ocean Articles** | On-demand AI-generated, in-depth scientific articles on marine biology and oceanography |
+| 🧭 **Unified Dashboard** | Single-pane navigation across all tools with a clean dark-themed sidebar |
 
 ---
 
@@ -105,95 +96,40 @@ Stay current with ocean science without trawling through academic journals. Ente
 
 ### Core Framework & Language
 
-| Technology | Version | Purpose |
-|---|---|---|
-| <img src="https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white" height="22"/> **Next.js** | 15.3.3 | Full-stack React framework with App Router, Server Actions, and SSR/SSG |
-| <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" height="22"/> **React** | 18.3.1 | Component-based UI library |
-| <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="22"/> **TypeScript** | 5.x | Strict type safety across the entire codebase |
+| Technology | Description |
+|---|---|
+| [![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/) | React framework with App Router, Server Components & Server Actions |
+| [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/) | Statically typed JavaScript for robust, maintainable code |
+| [![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/) | UI rendering library powering all interactive components |
 
 ### Styling & UI
 
-| Technology | Version | Purpose |
-|---|---|---|
-| <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white" height="22"/> **Tailwind CSS** | 3.4.1 | Utility-first CSS framework for rapid UI development |
-| <img src="https://img.shields.io/badge/shadcn%2Fui-000000?logo=shadcnui&logoColor=white" height="22"/> **ShadCN UI** | Latest | Accessible, composable component library built on Radix UI primitives |
-| <img src="https://img.shields.io/badge/Radix_UI-161618?logo=radix-ui&logoColor=white" height="22"/> **Radix UI** | Various | Headless, accessible UI primitives (Dialog, Slider, Checkbox, Tooltip, etc.) |
-| <img src="https://img.shields.io/badge/Lucide-F56565?logo=lucide&logoColor=white" height="22"/> **Lucide React** | 0.475 | Beautiful, consistent open-source icon set |
-
-### AI & Generative Intelligence
-
-| Technology | Version | Purpose |
-|---|---|---|
-| <img src="https://img.shields.io/badge/Google_Genkit-4285F4?logo=google&logoColor=white" height="22"/> **Google Genkit** | 1.14.1 | AI orchestration framework for defining flows, prompts, and tools |
-| <img src="https://img.shields.io/badge/Gemini_2.5_Flash-8E75B2?logo=google-gemini&logoColor=white" height="22"/> **Gemini 2.5 Flash** | Latest | Google's fast, multimodal LLM — used for all AI features |
-| <img src="https://img.shields.io/badge/@genkit--ai/googleai-4285F4?logo=google&logoColor=white" height="22"/> **@genkit-ai/googleai** | 1.14.1 | Genkit plugin connecting flows to Google AI models |
-
-### Forms, Validation & Data
-
-| Technology | Version | Purpose |
-|---|---|---|
-| <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?logo=reacthookform&logoColor=white" height="22"/> **React Hook Form** | 7.54.2 | Performant, flexible form management |
-| <img src="https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white" height="22"/> **Zod** | 3.24.2 | TypeScript-first schema declaration and validation |
-| <img src="https://img.shields.io/badge/Recharts-22B5BF?logo=chart.js&logoColor=white" height="22"/> **Recharts** | 2.15.1 | Composable charting library for data visualization |
-| <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" height="22"/> **Firebase** | 11.9.1 | Backend services and authentication infrastructure |
-
-### Deployment & DevOps
-
-| Technology | Purpose |
+| Technology | Description |
 |---|---|
-| <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" height="22"/> **Vercel** | Production deployment with automatic CI/CD from GitHub |
-| <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white" height="22"/> **GitHub** | Source control and CI/CD trigger |
+| [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/) | Utility-first CSS for rapid, consistent, responsive styling |
+| [![ShadCN UI](https://img.shields.io/badge/ShadCN_UI-000000?style=flat-square&logo=shadcnui&logoColor=white)](https://ui.shadcn.com/) | Accessible, composable component library built on Radix UI |
+| [![Lucide](https://img.shields.io/badge/Lucide_React-F56565?style=flat-square&logo=lucide&logoColor=white)](https://lucide.dev/) | Clean, consistent SVG icon library |
 
----
+### AI & Machine Learning
 
-## 🏗️ Project Architecture
-
-```
-AquaInsights/
-├── src/
-│   ├── ai/
-│   │   ├── genkit.ts                          # Genkit instance + Gemini model config
-│   │   ├── dev.ts                             # Genkit dev server entry point
-│   │   └── flows/
-│   │       ├── cross-domain-correlation.ts    # AI flow: dataset correlation analysis
-│   │       ├── generate-ocean-articles.ts     # AI flow: topic → full article
-│   │       └── taxonomic-assistant-species-identification.ts  # AI flow: species ID
-│   ├── app/
-│   │   ├── page.tsx                           # Landing page (hero + CTA)
-│   │   └── dashboard/
-│   │       ├── layout.tsx                     # Dashboard shell with sidebar nav
-│   │       ├── page.tsx                       # Dashboard home / redirect
-│   │       ├── correlation/page.tsx           # Cross-domain correlation UI
-│   │       ├── otolith/page.tsx               # Otolith visualizer UI
-│   │       ├── edna/page.tsx                  # eDNA analysis (EDNA)
-│   │       ├── taxonomy/page.tsx              # Taxonomic assistant UI
-│   │       └── articles/page.tsx             # Ocean articles generator UI
-│   ├── components/
-│   │   ├── features/                          # Feature-specific components
-│   │   │   ├── correlation-form.tsx
-│   │   │   ├── taxonomic-assistant.tsx
-│   │   │   ├── ocean-articles.tsx
-│   │   │   └── otolith-visualizer.tsx
-│   │   └── ui/                                # ShadCN UI primitives
-│   └── lib/
-│       ├── actions.ts                         # Next.js Server Actions (AI flow wrappers)
-│       └── utils.ts                           # Shared utility functions
-├── public/
-│   └── screenshots/                           # App screenshots for README
-├── next.config.ts                             # Next.js config (serverExternalPackages, images)
-├── tailwind.config.ts                         # Tailwind theme customization
-└── package.json
-```
-
-### Key Architectural Decisions
-
-| Decision | Rationale |
+| Technology | Description |
 |---|---|
-| **Next.js App Router** | Enables Server Components and Server Actions — Genkit AI calls run entirely server-side, never exposing API keys to the client |
-| **Server Actions for AI** | All Genkit flows are invoked via `'use server'` actions in `src/lib/actions.ts`, keeping AI logic in the Node.js runtime and away from webpack bundling |
-| **serverExternalPackages** | Genkit, OpenTelemetry, and Handlebars are declared as server-external to prevent webpack from attempting to bundle Node.js-only modules |
-| **ShadCN + Radix UI** | Provides fully accessible, unstyled primitives that compose cleanly with Tailwind CSS — no CSS overrides needed |
-| **Zod for API validation** | All AI flow inputs are validated with Zod schemas before being passed to Genkit, preventing malformed prompts and providing clear error messages |
+| [![Google Genkit](https://img.shields.io/badge/Google_Genkit-4285F4?style=flat-square&logo=google&logoColor=white)](https://firebase.google.com/docs/genkit) | AI orchestration framework for defining flows, prompts, and tools |
+| [![Gemini 2.5 Flash](https://img.shields.io/badge/Gemini_2.5_Flash-8E24AA?style=flat-square&logo=google&logoColor=white)](https://deepmind.google/technologies/gemini/) | Google's fast, multimodal LLM powering all AI features |
+
+### Forms & Validation
+
+| Technology | Description |
+|---|---|
+| [![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)](https://react-hook-form.com/) | Performant, flexible form state management |
+| [![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)](https://zod.dev/) | TypeScript-first schema declaration and runtime validation |
+
+### Deployment & Infrastructure
+
+| Technology | Description |
+|---|---|
+| [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/) | Zero-config deployment platform with edge network & CI/CD |
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/) | Source control, version management, and automated deployments |
 
 ---
 
@@ -201,116 +137,114 @@ AquaInsights/
 
 ### Prerequisites
 
-- **Node.js** v18 or later ([download](https://nodejs.org/))
-- **npm** (comes with Node.js) or another package manager
-- A **Google AI API Key** for Gemini ([get one free at Google AI Studio](https://aistudio.google.com/app/apikey))
+- **Node.js** v18 or later ([download here](https://nodejs.org/))
+- **npm** (comes with Node.js) or any compatible package manager
+- A **Google AI API Key** for Gemini (get one at [Google AI Studio](https://aistudio.google.com/apikey))
 
 ### Installation
 
-**1. Clone the repository**
+**1. Clone the repository:**
 ```bash
 git clone https://github.com/GayatriParimiDev/AquaInsights.git
 cd AquaInsights
 ```
 
-**2. Install dependencies**
+**2. Install dependencies:**
 ```bash
 npm install
 ```
 
-**3. Configure environment variables**
+**3. Configure environment variables:**
 
 Create a `.env.local` file in the project root:
 ```env
-# Required — Google AI API key for Gemini (used by Genkit)
 GOOGLE_GENAI_API_KEY=your_google_ai_api_key_here
 ```
-> 🔑 Get your free API key at [Google AI Studio](https://aistudio.google.com/app/apikey). Gemini 2.5 Flash has a generous free tier (1,500 requests/day).
 
-**4. Start the development server**
+> ⚠️ **Important:** Never commit your `.env.local` file. It is already included in `.gitignore`.
+
+**4. Start the development server:**
 ```bash
 npm run dev
 ```
-Open [http://localhost:9002](http://localhost:9002) in your browser.
 
-**5. (Optional) Run the Genkit developer UI**
-```bash
-npm run genkit:dev
-```
-This launches the Genkit Flow Runner UI at `http://localhost:4000` — useful for testing AI flows in isolation.
+Open [http://localhost:3000](http://localhost:3000) in your browser. The app will hot-reload as you make changes.
 
 ---
 
-## 🌐 Deployment on Vercel
+## 📁 Project Structure
 
-This project is optimized for Vercel deployment.
-
-**1. Push to GitHub** (already done if you cloned this repo)
-
-**2. Connect to Vercel**
-- Go to [vercel.com](https://vercel.com) → **New Project** → Import your GitHub repo
-- Vercel auto-detects Next.js and configures the build
-
-**3. Add Environment Variables in Vercel**
-In your Vercel project → **Settings → Environment Variables**, add:
 ```
-GOOGLE_GENAI_API_KEY = your_google_ai_api_key_here
+AquaInsights/
+├── src/
+│   ├── ai/
+│   │   ├── flows/                    # Genkit AI flow definitions
+│   │   │   ├── cross-domain-correlation.ts
+│   │   │   ├── generate-ocean-articles.ts
+│   │   │   └── taxonomic-assistant-species-identification.ts
+│   │   └── genkit.ts                 # Genkit + Google AI plugin configuration
+│   ├── app/
+│   │   ├── dashboard/
+│   │   │   ├── correlation/          # Correlation Analysis page
+│   │   │   ├── edna/                 # eDNA analysis page
+│   │   │   ├── otolith/             # Otolith Visualizer page
+│   │   │   ├── taxonomy/            # Taxonomic Assistant page
+│   │   │   └── articles/            # AI Ocean Articles page
+│   │   └── page.tsx                 # Landing page
+│   ├── components/
+│   │   ├── features/                # Feature-specific components
+│   │   └── ui/                      # ShadCN UI base components
+│   └── lib/
+│       └── actions.ts               # Next.js Server Actions (AI calls)
+├── public/                          # Static assets
+├── docs/screenshots/                # README screenshots
+├── next.config.ts                   # Next.js configuration
+└── tailwind.config.ts               # Tailwind CSS theme configuration
 ```
-> ⚠️ **This is critical.** Without this key, all AI features will fail at runtime even if the build succeeds.
-
-**4. Deploy**
-Vercel deploys automatically on every push to `main`.
-
-### Cost Considerations on Vercel
-
-| Service | Free Tier | Beyond Free Tier |
-|---|---|---|
-| **Vercel Hosting** | Hobby plan: 100GB bandwidth, unlimited static pages | Pro plan: $20/month |
-| **Vercel Functions** | 100GB-hours execution/month | Pay per GB-hr |
-| **Google Gemini API** | 1,500 requests/day, 1M tokens/min (Flash) | Pay per million tokens |
-
-For personal or research use, **you will not be charged** as long as usage stays within these free tier limits. The Gemini API free tier is very generous for non-production/demo workloads.
 
 ---
 
-## 📋 Available Scripts
+## 🤖 AI Features Deep Dive
 
-| Command | Description |
+### Cross-Domain Correlation Analysis
+Uses a **Genkit flow** with a custom `datasetSelector` tool. The AI is prompted as a marine data analyst, selects the most relevant datasets based on your research query, and performs a statistical correlation analysis returning both raw results and key scientific insights.
+
+### Taxonomic Assistant (Species Identification)
+A conversational AI flow where users describe morphological characteristics of an unknown marine organism. Gemini 2.5 Flash returns a structured taxonomic classification including **Kingdom → Species** hierarchy, common names, and typical habitats.
+
+### AI Ocean Articles Generator
+Given a topic (e.g., *"Deep-sea hydrothermal vents"*), Genkit orchestrates a Gemini prompt that produces a well-structured, scientifically accurate article complete with an introduction, body sections, and conclusion — ready to be cited and shared.
+
+---
+
+## 🌍 Deployment on Vercel
+
+The application is continuously deployed via **Vercel** on every push to `main`.
+
+### Environment Variables Required on Vercel
+Go to your **Vercel Project → Settings → Environment Variables** and add:
+
+| Variable | Description |
 |---|---|
-| `npm run dev` | Start development server with Turbopack on port 9002 |
-| `npm run build` | Build the production bundle |
-| `npm run start` | Start the production server |
-| `npm run lint` | Run ESLint across the codebase |
-| `npm run typecheck` | Run TypeScript type checking without emitting files |
-| `npm run genkit:dev` | Start Genkit developer UI for testing AI flows |
-| `npm run genkit:watch` | Start Genkit developer UI in watch mode (hot-reload on flow changes) |
+| `GOOGLE_GENAI_API_KEY` | Your Google AI Studio API key for Gemini access |
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Here's how:
-
-1. **Fork** the repository
-2. **Create** a feature branch: `git checkout -b feature/amazing-feature`
-3. **Commit** your changes: `git commit -m 'Add amazing feature'`
-4. **Push** to the branch: `git push origin feature/amazing-feature`
-5. **Open a Pull Request**
-
-Please make sure your code passes `npm run typecheck` and `npm run lint` before submitting.
+### Build Configuration
+No special build configuration needed — Vercel auto-detects Next.js and applies optimal settings. The `next.config.ts` includes:
+- `serverExternalPackages` for Genkit, OpenTelemetry & Handlebars (keeps AI libraries server-side only)
+- Image optimization for all external image domains used in the platform
 
 ---
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** — see the [`LICENSE`](LICENSE) file for details.
 
 ---
 
 <div align="center">
 
-Made with 💙 for the ocean, by **Gayatri Parimisetti**
+Made with 🌊 by [Gayatri Parimi](https://github.com/GayatriParimiDev)
 
-[![GitHub](https://img.shields.io/badge/GitHub-GayatriParimiDev-181717?style=flat-square&logo=github)](https://github.com/GayatriParimiDev)
+*Protecting our oceans starts with understanding them.*
 
 </div>
