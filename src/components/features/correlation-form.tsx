@@ -71,11 +71,12 @@ export default function CorrelationForm() {
       const response = await runCrossDomainCorrelation(input);
       setResult(response);
     } catch (error) {
+      const errorMessage = error instanceof Error ? error.message : String(error);
       console.error(error);
       toast({
         variant: 'destructive',
         title: 'Analysis Failed',
-        description: 'An error occurred while running the correlation analysis.',
+        description: errorMessage || 'An error occurred while running the correlation analysis.',
         action: <AlertCircle />,
       });
     } finally {
